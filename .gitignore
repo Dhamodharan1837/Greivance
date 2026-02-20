@@ -1,0 +1,49 @@
+# Common ignores
+.DS_Store
+Thumbs.db
+.env
+.idea
+.vscode
+*.log
+
+# Frontend (Node/Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Backend (Python/Django)
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.env
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+backend/venv/
+backend/env/
+backend/.venv/
+backend/.env/
+backend/htmlcov/
+backend/.tox/
+backend/.coverage
+backend/.cache
+backend/nosetests.xml
+backend/coverage.xml
+backend/*.mo
+backend/*.pot
+backend/*.log
+backend/local_settings.py
+backend/celerybeat-schedule
+backend/celerybeat.pid
+
+# System specific
+.antigravity/
+.gemini/
